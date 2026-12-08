@@ -1,0 +1,40 @@
+=== LOG EKSEKUSI klasifikasi_cabai.py ===
+Waktu     : 2026-12-08 19:37:52 WIB
+Python    : Python 3.12.3
+Paket     :
+  matplotlib==3.11.2
+  numpy==2.5.4
+  opencv-python==5.0.0.93
+  openpyxl==3.1.5
+  pandas==3.0.6
+Jumlah foto segar       : 28
+Jumlah foto tidak_segar : 28
+-----------------------------------------
+Foto ditemukan: 56
+Ekstraksi selesai: 56 foto x 16 fitur
+Data latih: 44 | Data uji: 12
+
+===== HASIL (DATA UJI) =====
+              Nama_File  Kelas_Asli    Prediksi Hasil
+IMG_20261016_095936.jpg       segar       segar Benar
+IMG_20261016_100051.jpg       segar       segar Benar
+IMG_20261018_110309.jpg       segar       segar Benar
+IMG_20261018_110322.jpg       segar       segar Benar
+IMG_20261018_110541.jpg       segar       segar Benar
+IMG_20261018_110559.jpg       segar       segar Benar
+IMG_20261018_104425.jpg tidak_segar tidak_segar Benar
+IMG_20261018_104609.jpg tidak_segar tidak_segar Benar
+IMG_20261018_104621.jpg tidak_segar tidak_segar Benar
+IMG_20261018_104702.jpg tidak_segar tidak_segar Benar
+IMG_20261018_104749.jpg tidak_segar tidak_segar Benar
+IMG_20261018_105007.jpg tidak_segar tidak_segar Benar
+
+K = 3 | TP=6 FN=0 FP=0 TN=6
+Akurasi 1.0000 | Presisi 1.0000 | Recall 1.0000 | F1 1.0000
+
+Foto sampel untuk Excel manual: IMG_20261016_095936.jpg (kelas asli segar, prediksi segar)
+Excel     : ./output/hasil_klasifikasi.xlsx
+Gambar    : ./output/gambar
+Model     : ./output/model_knn.npz
+-----------------------------------------
+Selesai: 2026-12-08 19:37:56 WIB

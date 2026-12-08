@@ -1,0 +1,19 @@
+# Lingkungan virtual dan cache Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Editor / sistem operasi
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Foto uji coba untuk prediksi_foto_baru.py (tidak ikut diunggah)
+foto_baru/
+
+# Alat sekali pakai (cek GPS foto), tidak perlu diunggah
+cek_gps_foto.py
